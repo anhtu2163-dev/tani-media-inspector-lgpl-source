@@ -1,0 +1,115 @@
+================================================================================
+TANI MEDIA INSPECTOR — OPEN SOURCE & THIRD-PARTY LEGAL NOTICES
+Publisher: TaNi Digital Labs
+Product: TaNi Media Inspector (Windows 10/11 Desktop, x64)
+================================================================================
+
+1. OVERVIEW & USER RIGHTS UNDER THE GNU LESSER GENERAL PUBLIC LICENSE (LGPL)
+--------------------------------------------------------------------------------
+TaNi Media Inspector invokes the external command-line executables "ffmpeg.exe"
+and "ffprobe.exe" out-of-process (from the FFmpeg project, built as dynamic
+shared libraries: avcodec-63.dll, avdevice-63.dll, avfilter-12.dll,
+avformat-63.dll, avutil-61.dll, swresample-7.dll, and swscale-10.dll).
+
+- FFmpeg Version: n9.1-10-g918444b930-20261205 (Upstream Commit: 918444b930)
+- Build System: BtbN/FFmpeg-Builds (Commit: 451e14d68f79cb7aa7916ff7f50961fc306ffb1f,
+  GitHub Actions Run ID: 47518051929, 2026-12-05T12:08:28Z -> 13:49:59Z)
+- Release Asset: ffmpeg-n9.1-latest-win64-lgpl-shared-9.1.zip
+  (SHA-256: 4BE6BEBED97E01479030AA21A15566A4D97C39B94B80FDC733CB22856F3991C2)
+- Governing License of the FFmpeg Shared Build:
+  GNU Lesser General Public License Version 3 (LGPLv3, via --enable-version3;
+  no --enable-gpl and no --enable-nonfree), incorporating the terms of GNU
+  General Public License Version 3 (GPLv3) supplemented by the LGPLv3 additional
+  permissions. Full verbatim copies are provided in:
+  * licenses/COPYING.LGPLv3
+  * licenses/COPYING.GPLv3
+  * licenses/COPYING.LGPLv2.1
+  * licenses/LICENSE.md
+
+YOUR RIGHTS TO MODIFY, REPLACE, AND DEBUG LGPL COMPONENTS:
+In accordance with Section 4 of the GNU Lesser General Public License v3 (and
+Section 6 of the LGPL v2.1 where applicable):
+1. You are permitted to modify the LGPL-covered libraries included with this
+   software and to reverse-engineer, decompile, or disassemble for the purpose
+   of debugging such modifications. Nothing in the TaNi Media Inspector End-User
+   License Agreement (EULA) restricts this right.
+2. You may replace the shared FFmpeg dynamic libraries (avcodec-63.dll,
+   avdevice-63.dll, avfilter-12.dll, avformat-63.dll, avutil-61.dll,
+   swresample-7.dll, swscale-10.dll) directly in an unpacked deployment, OR
+   configure TaNi Media Inspector (including when packaged via MSIX) to use any
+   compatible custom-built FFmpeg directory containing "ffmpeg.exe" and
+   "ffprobe.exe" via:
+   [Settings -> FFmpeg Engine & Custom LGPL Path -> Browse...]
+
+
+2. MANDATORY INDEPENDENT JPEG GROUP (IJG) ATTRIBUTION
+--------------------------------------------------------------------------------
+This software is based in part on the work of the Independent JPEG Group.
+Specifically, libavcodec/jfdctfst.c, libavcodec/jfdctint_template.c, and
+libavcodec/jrevdct.c within FFmpeg's libavcodec (avcodec-63.dll) are derived
+from libjpeg by the Independent JPEG Group and are included in their unmodified
+upstream form as of FFmpeg commit 918444b930.
+
+
+3. FFMPEG & COPYLEFT / WEAK-COPYLEFT LIBRARIES (LGPL / MPL)
+--------------------------------------------------------------------------------
+Proposed Public Corresponding Source Repository (pending PO publication):
+  Repository:  tani-media-inspector-lgpl-source
+  Release Tag: ffmpeg-lgpl-9.1-918444b930
+
+3.1. FFmpeg Core
+  - Copyright (c) 2000-2026 the FFmpeg developers.
+  - FFmpeg is a trademark of Fabrice Bellard, originator of the FFmpeg project.
+  - License: LGPLv2.1+ (configured with --enable-version3 -> LGPLv3).
+  - Pinned Commit: 918444b930
+  - Local Archive: ffmpeg-918444b930-src.tar.gz
+    (SHA-256: 7A774AD12D2653831091D9BDFCE9E16EA7469B2DEA23848A8DECC6A9303CEB8C)
+
+3.2. BtbN/FFmpeg-Builds Scripts & Patches
+  - License: MIT / Build Scripts.
+  - Pinned Commit: 451e14d68f79cb7aa7916ff7f50961fc306ffb1f
+  - Local Archive: FFmpeg-Builds-451e14d68f79cb7aa7916ff7f50961fc306ffb1f.zip
+    (SHA-256: CCF0B1E5E4C710853057B85518CA8D51F54F20B022BF2B3FB0789B46C57CF5F1)
+
+3.3. Statically Linked LGPL/MPL Libraries in BtbN FFmpeg 9.1 Shared DLLs
+  Exact upstream revisions pinned in FFmpeg-Builds (451e14d68f79cb7aa7916ff7f50961fc306ffb1f):
+  - LAME MP3 Encoder (libmp3lame) — LGPLv2.0+ — https://svn.code.sf.net/p/lame/svn/trunk/lame @ SVN r7153
+  - SoX Resampler (libsoxr) — LGPLv2.1+ — https://git.code.sf.net/p/soxr/code @ 945b592b70470e29f917f4de89b4281fbbd540c0
+  - GNU libiconv — LGPLv2.1+ — https://git.savannah.gnu.org/git/libiconv.git @ baaba39736e3b498e1597bf0e5e899b1f753fb01
+  - GNU gnulib (build dep of libiconv) — LGPLv2.1+/GPLv3+ — https://git.savannah.gnu.org/git/gnulib.git @ f9e4c24e9bf3f878a11505a8d06bec965f0fca02
+  - GNU MP (gmp) — LGPLv3+/GPLv2+ — https://github.com/BtbN/gmplib.git @ f9095918ead819c0a2340232891b5acac24b8085
+  - GNU FriBidi — LGPLv2.1+ — https://github.com/fribidi/fribidi.git @ 15393e4937aa95bcf865d92143735746aeb654fa
+  - aribb24 — LGPLv3+ — https://github.com/nkoriyama/aribb24.git @ 5e9be272f96e00f15a2f3c5f8ba7e124862aec38
+  - libbluray — LGPLv2.1+ — https://code.videolan.org/videolan/libbluray.git @ 4613535451af402c6d72665e8cd88be1b29c9158
+  - libudfread — LGPLv2.1+ — https://code.videolan.org/videolan/libudfread.git @ b0bc6957e7e07d5f35391f210596d9eb71cffdd9
+  - Game_Music_Emu (libgme) — LGPLv2.1+ — https://github.com/libgme/game-music-emu.git @ 8238afd9503a59ffcec0e2685584d5ce819ad7c6
+  - libplacebo — LGPLv2.1+ — https://code.videolan.org/videolan/libplacebo.git @ e608e5b799b6515af2689fddbbed66ffae7b724c
+  - librsvg — LGPLv2.1+ — https://github.com/GNOME/librsvg.git @ a6ab2529560de5e17551a9ca3ed9e8a9b9bc9a2e
+  - twolame — LGPLv2.1+ — https://github.com/njh/twolame.git @ 6fced852d4d5cfad58cf9dbe3ea619b08e87d398
+  - openal-soft — LGPLv2+ — https://github.com/kcat/openal-soft.git @ 0609c8df5848040a13d67d790ac65ed95fad265f
+  - vapoursynth — LGPLv2.1+ — https://github.com/vapoursynth/vapoursynth.git @ tag R82
+  - Haivision libsrt — MPL-2.0 (Section 3.2 source notice) — https://github.com/Haivision/srt.git @ 23af65f7dafb0f65b80312b859f80aeece557924
+  - ZeroMQ (libzmq) — MPL-2.0 (Section 3.2 source notice) — https://github.com/zeromq/libzmq.git @ 46493370217ac135246617fa2f6ac819d8b61bfc
+
+
+4. PERMISSIVE THIRD-PARTY LIBRARIES IN FFMPEG 9.1 SHARED DLLS & .NET APP
+--------------------------------------------------------------------------------
+4.1. Permissive Libraries Compiled into BtbN FFmpeg 9.1 LGPL-Shared:
+  zlib (Zlib), xz/lzma (0BSD/Public Domain), libxml2 (MIT), libvmaf (BSD-2-Clause-Patent),
+  fontconfig (MIT), harfbuzz (MIT), freetype (FTL), lcms2 (MIT), vulkan-loader (Apache-2.0),
+  libdav1d (BSD-2-Clause), libvorbis (BSD-3-Clause), librav1e (BSD-2-Clause),
+  libogg (BSD-3-Clause), liblcevc-dec (BSD-3-Clause), opencl-icd (Apache-2.0), amf (MIT),
+  libaom (BSD-2-Clause), chromaprint (MIT), ffnvcodec (MIT), libkvazaar (BSD-3-Clause),
+  libaribcaption (MIT), libass (ISC), libjxl (BSD-3-Clause), libopus (BSD-3-Clause),
+  librist (BSD-2-Clause), libssh (LGPLv2.1+), libtheora (BSD-3-Clause),
+  libvpx (BSD-3-Clause), libwebp (BSD-3-Clause), lv2 (ISC), libvpl (MIT),
+  liboapv (BSD-3-Clause), opencore-amrnb/wb (Apache-2.0, requires --enable-version3),
+  openh264 (BSD-2-Clause), openjpeg (BSD-2-Clause), openmpt (BSD-3-Clause), sdl2 (Zlib),
+  snappy (BSD-3-Clause), svtav1 (BSD-3-Clause-Clear), uavs3d (BSD-3-Clause),
+  vvenc (BSD-3-Clause), zimg (WTFPL), libcurl (MIT/curl), schannel (Windows OS).
+
+4.2. Application NuGet Dependencies (.NET 10 / WPF):
+  - CommunityToolkit.Mvvm (MIT)
+  - Microsoft.Data.Sqlite / SQLitePCLRaw (MIT / Apache-2.0)
+  - Microsoft.Windows.SDK.Contracts / CsWinRT projections (MIT)
+  - xunit / Microsoft.NET.Test.Sdk (Apache-2.0 / MIT — test projects only, not shipped)

@@ -1,0 +1,256 @@
+﻿{
+    "bomFormat":  "CycloneDX",
+    "components":  [
+                       {
+                           "licenses":  [
+                                            {
+                                                "license":  {
+                                                                "id":  "LGPL-3.0-or-later"
+                                                            }
+                                            }
+                                        ],
+                           "name":  "FFmpeg",
+                           "version":  "n9.1-10-g918444b930-20261205",
+                           "type":  "library",
+                           "externalReferences":  [
+                                                      {
+                                                          "type":  "vcs",
+                                                          "url":  "https://git.ffmpeg.org/ffmpeg.git@918444b930"
+                                                      }
+                                                  ]
+                       },
+                       {
+                           "licenses":  [
+                                            {
+                                                "license":  {
+                                                                "id":  "MIT"
+                                                            }
+                                            }
+                                        ],
+                           "name":  "BtbN/FFmpeg-Builds",
+                           "version":  "451e14d68f79cb7aa7916ff7f50961fc306ffb1f",
+                           "type":  "library",
+                           "externalReferences":  [
+                                                      {
+                                                          "type":  "vcs",
+                                                          "url":  "https://github.com/BtbN/FFmpeg-Builds.git@451e14d68f79cb7aa7916ff7f50961fc306ffb1f"
+                                                      }
+                                                  ]
+                       },
+                       {
+                           "licenses":  [
+                                            {
+                                                "license":  {
+                                                                "id":  "LGPL-2.0-or-later"
+                                                            }
+                                            }
+                                        ],
+                           "name":  "libmp3lame",
+                           "version":  "SVN r7153",
+                           "type":  "library"
+                       },
+                       {
+                           "licenses":  [
+                                            {
+                                                "license":  {
+                                                                "id":  "LGPL-2.1-or-later"
+                                                            }
+                                            }
+                                        ],
+                           "name":  "libsoxr",
+                           "version":  "945b592b70470e29f917f4de89b4281fbbd540c0",
+                           "type":  "library"
+                       },
+                       {
+                           "licenses":  [
+                                            {
+                                                "license":  {
+                                                                "id":  "LGPL-2.1-or-later"
+                                                            }
+                                            }
+                                        ],
+                           "name":  "libiconv",
+                           "version":  "baaba39736e3b498e1597bf0e5e899b1f753fb01",
+                           "type":  "library"
+                       },
+                       {
+                           "licenses":  [
+                                            {
+                                                "license":  {
+                                                                "id":  "LGPL-2.1-or-later"
+                                                            }
+                                            }
+                                        ],
+                           "name":  "gnulib",
+                           "version":  "f9e4c24e9bf3f878a11505a8d06bec965f0fca02",
+                           "type":  "library"
+                       },
+                       {
+                           "licenses":  [
+                                            {
+                                                "license":  {
+                                                                "id":  "LGPL-3.0-or-later"
+                                                            }
+                                            }
+                                        ],
+                           "name":  "gmp",
+                           "version":  "f9095918ead819c0a2340232891b5acac24b8085",
+                           "type":  "library"
+                       },
+                       {
+                           "licenses":  [
+                                            {
+                                                "license":  {
+                                                                "id":  "LGPL-2.1-or-later"
+                                                            }
+                                            }
+                                        ],
+                           "name":  "fribidi",
+                           "version":  "15393e4937aa95bcf865d92143735746aeb654fa",
+                           "type":  "library"
+                       },
+                       {
+                           "licenses":  [
+                                            {
+                                                "license":  {
+                                                                "id":  "LGPL-3.0-or-later"
+                                                            }
+                                            }
+                                        ],
+                           "name":  "aribb24",
+                           "version":  "5e9be272f96e00f15a2f3c5f8ba7e124862aec38",
+                           "type":  "library"
+                       },
+                       {
+                           "licenses":  [
+                                            {
+                                                "license":  {
+                                                                "id":  "LGPL-2.1-or-later"
+                                                            }
+                                            }
+                                        ],
+                           "name":  "libbluray",
+                           "version":  "4613535451af402c6d72665e8cd88be1b29c9158",
+                           "type":  "library"
+                       },
+                       {
+                           "licenses":  [
+                                            {
+                                                "license":  {
+                                                                "id":  "LGPL-2.1-or-later"
+                                                            }
+                                            }
+                                        ],
+                           "name":  "libudfread",
+                           "version":  "b0bc6957e7e07d5f35391f210596d9eb71cffdd9",
+                           "type":  "library"
+                       },
+                       {
+                           "licenses":  [
+                                            {
+                                                "license":  {
+                                                                "id":  "LGPL-2.1-or-later"
+                                                            }
+                                            }
+                                        ],
+                           "name":  "game-music-emu",
+                           "version":  "8238afd9503a59ffcec0e2685584d5ce819ad7c6",
+                           "type":  "library"
+                       },
+                       {
+                           "licenses":  [
+                                            {
+                                                "license":  {
+                                                                "id":  "LGPL-2.1-or-later"
+                                                            }
+                                            }
+                                        ],
+                           "name":  "libplacebo",
+                           "version":  "e608e5b799b6515af2689fddbbed66ffae7b724c",
+                           "type":  "library"
+                       },
+                       {
+                           "licenses":  [
+                                            {
+                                                "license":  {
+                                                                "id":  "LGPL-2.1-or-later"
+                                                            }
+                                            }
+                                        ],
+                           "name":  "librsvg",
+                           "version":  "a6ab2529560de5e17551a9ca3ed9e8a9b9bc9a2e",
+                           "type":  "library"
+                       },
+                       {
+                           "licenses":  [
+                                            {
+                                                "license":  {
+                                                                "id":  "LGPL-2.1-or-later"
+                                                            }
+                                            }
+                                        ],
+                           "name":  "twolame",
+                           "version":  "6fced852d4d5cfad58cf9dbe3ea619b08e87d398",
+                           "type":  "library"
+                       },
+                       {
+                           "licenses":  [
+                                            {
+                                                "license":  {
+                                                                "id":  "LGPL-2.0-or-later"
+                                                            }
+                                            }
+                                        ],
+                           "name":  "openal-soft",
+                           "version":  "0609c8df5848040a13d67d790ac65ed95fad265f",
+                           "type":  "library"
+                       },
+                       {
+                           "licenses":  [
+                                            {
+                                                "license":  {
+                                                                "id":  "LGPL-2.1-or-later"
+                                                            }
+                                            }
+                                        ],
+                           "name":  "vapoursynth",
+                           "version":  "R82",
+                           "type":  "library"
+                       },
+                       {
+                           "licenses":  [
+                                            {
+                                                "license":  {
+                                                                "id":  "MPL-2.0"
+                                                            }
+                                            }
+                                        ],
+                           "name":  "srt",
+                           "version":  "23af65f7dafb0f65b80312b859f80aeece557924",
+                           "type":  "library"
+                       },
+                       {
+                           "licenses":  [
+                                            {
+                                                "license":  {
+                                                                "id":  "MPL-2.0"
+                                                            }
+                                            }
+                                        ],
+                           "name":  "libzmq",
+                           "version":  "46493370217ac135246617fa2f6ac819d8b61bfc",
+                           "type":  "library"
+                       }
+                   ],
+    "specVersion":  "1.5",
+    "version":  1,
+    "metadata":  {
+                     "timestamp":  "2026-12-06T08:17:00Z",
+                     "component":  {
+                                       "publisher":  "TaNi Digital Labs",
+                                       "name":  "TaNi Media Inspector",
+                                       "version":  "1.0.0.0",
+                                       "type":  "application"
+                                   }
+                 }
+}

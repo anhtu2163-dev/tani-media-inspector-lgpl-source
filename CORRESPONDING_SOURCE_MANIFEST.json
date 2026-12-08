@@ -1,0 +1,57 @@
+{
+  "ManifestVersion": "1.0.0-phase4c1-complete",
+  "GeneratedAtUtc": "2026-12-06T08:25:00Z",
+  "Product": "TaNi Media Inspector",
+  "Publisher": "TaNi Digital Labs",
+  "ProposedPublicRepo": "anhtu2163-dev/tani-media-inspector-lgpl-source",
+  "ProposedReleaseTag": "ffmpeg-lgpl-9.1-918444b930",
+  "ComplianceGateStatus": "SOURCE_ARCHIVES_19_OF_19_COMPLETE_PENDING_PO_RELEASE_AND_LEGAL_SIGNOFF",
+  "BinaryDistribution": {
+    "SourceReleaseProvider": "BtbN/FFmpeg-Builds",
+    "GitHubActionsRunId": 47518051929,
+    "FFmpegBuildsCommit": "451e14d68f79cb7aa7916ff7f50961fc306ffb1f",
+    "FFmpegCommit": "918444b930",
+    "VersionString": "n9.1-10-g918444b930-20261205",
+    "ArchiveName": "ffmpeg-n9.1-latest-win64-lgpl-shared-9.1.zip",
+    "ArchiveSha256": "4BE6BEBED97E01479030AA21A15566A4D97C39B94B80FDC733CB22856F3991C2",
+    "RequiredRuntimeFiles": [
+      { "File": "ffmpeg.exe", "SizeBytes": 575488, "Sha256": "63D97D92FD5657FE0785777069311A13BE302EB6892B7B039A4C619364413C46" },
+      { "File": "ffprobe.exe", "SizeBytes": 279040, "Sha256": "6D1EC5DE5D29B57B91E03F23B4F05D3B72891AA360672BC5132C8E3F615789D7" },
+      { "File": "avcodec-63.dll", "SizeBytes": 94887424, "Sha256": "4D4F0910E8C3CF48CFCC552D0F17855DBDDC827B1A71875AC95CE8EF1B8C6CD3" },
+      { "File": "avdevice-63.dll", "SizeBytes": 4950528, "Sha256": "DEB263A793E21EFBD2C5E94404E60DBEEC3B73203AD58FBC087EF9630528A77B" },
+      { "File": "avfilter-12.dll", "SizeBytes": 32261120, "Sha256": "E345B1C7800D7AC80B1678C48A9EE3A02F4E4A02CE88C5B4392280730A676694" },
+      { "File": "avformat-63.dll", "SizeBytes": 22988288, "Sha256": "3ED4B8C5DFE34348C4C1F0771099594D60492AD0B8351FB9DC0B953851009532" },
+      { "File": "avutil-61.dll", "SizeBytes": 3055616, "Sha256": "C9EAA700D174955BABDF066FBEE8DB26134E28F9C4C863280ED60EB02CA4BF47" },
+      { "File": "swresample-7.dll", "SizeBytes": 754688, "Sha256": "9FA9447CAF55DBA9B7CA6448F3B8B3DB860282AB6EDFD624BADDFB5774AB4880" },
+      { "File": "swscale-10.dll", "SizeBytes": 2422784, "Sha256": "C48413B6FDB25D74D89A052E7630F76AD93D8198A430019A485FC1CBDC8629AA" }
+    ]
+  },
+  "LicenseTexts": [
+    { "File": "licenses/COPYING.LGPLv3", "SizeBytes": 7651, "Sha256": "DA7EABB7BAFDF7D3AE5E9F223AA5BDC1EECE45AC569DC21B3B037520B4464768" },
+    { "File": "licenses/COPYING.GPLv3", "SizeBytes": 35147, "Sha256": "8CEB4B9EE5ADEDDE47B31E975C1D90C73AD27B6B165A1DCD80C7C545EB65B903" },
+    { "File": "licenses/COPYING.LGPLv2.1", "SizeBytes": 26517, "Sha256": "246041B6ECF9BC32D718A62C57877C78B5EB397B6467E74ED7AE2626AB189C30" },
+    { "File": "licenses/LICENSE.md", "SizeBytes": 4352, "Sha256": "E6DC72D5665A1EBD6DCC841DE59278DAD4CA77ECC47B03F1064A55C3E9EA8BB8" },
+    { "File": "THIRD_PARTY_NOTICES.txt", "Description": "Consolidated third-party notices, IJG credit, LGPLv3/MPL-2.0/permissive notices" }
+  ],
+  "CorrespondingSourceArchives": [
+    { "Component": "FFmpeg Core", "License": "LGPLv3", "PinnedRevision": "918444b930", "Status": "PRESENT", "ArchiveFile": "corresponding_source/ffmpeg-918444b930-src.tar.gz", "SizeBytes": 18040423, "Sha256": "7A774AD12D2653831091D9BDFCE9E16EA7469B2DEA23848A8DECC6A9303CEB8C" },
+    { "Component": "BtbN/FFmpeg-Builds Scripts", "License": "MIT", "PinnedRevision": "451e14d68f79cb7aa7916ff7f50961fc306ffb1f", "Status": "PRESENT", "ArchiveFile": "corresponding_source/FFmpeg-Builds-451e14d68f79cb7aa7916ff7f50961fc306ffb1f.zip", "SizeBytes": 276566, "Sha256": "CCF0B1E5E4C710853057B85518CA8D51F54F20B022BF2B3FB0789B46C57CF5F1" },
+    { "Component": "LAME MP3 Encoder (libmp3lame)", "License": "LGPLv2.0+", "PinnedRevision": "SVN r7153", "Status": "PRESENT", "ArchiveFile": "corresponding_source/lame-svn-r7153.zip", "SizeBytes": 2558239, "Sha256": "D728165AEEBD88763418171A51CB5DEDFF1850B2AC06F11FA35E0C255954F31C" },
+    { "Component": "SoX Resampler (libsoxr)", "License": "LGPLv2.1+", "PinnedRevision": "945b592b70470e29f917f4de89b4281fbbd540c0", "Status": "PRESENT", "ArchiveFile": "corresponding_source/soxr-945b592b70470e29f917f4de89b4281fbbd540c0.zip", "SizeBytes": 217199, "Sha256": "EEC2F2E545B7DF046C6A930AD1444EFA58B5FE74BD851A083D5B6EB85519EFE6" },
+    { "Component": "GNU libiconv", "License": "LGPLv2.1+", "PinnedRevision": "baaba39736e3b498e1597bf0e5e899b1f753fb01", "Status": "PRESENT", "ArchiveFile": "corresponding_source/libiconv-baaba39736e3b498e1597bf0e5e899b1f753fb01.zip", "SizeBytes": 5323765, "Sha256": "98D57E97CB16A8132EFD4819942340A47724DEB71EC33DA60E073CE84ADC5D49", "VerifiedMirror": "https://skia.googlesource.com/third_party/libiconv" },
+    { "Component": "GNU gnulib (build dep of libiconv)", "License": "LGPLv2.1+ / GPLv3+", "PinnedRevision": "f9e4c24e9bf3f878a11505a8d06bec965f0fca02", "Status": "PRESENT", "ArchiveFile": "corresponding_source/gnulib-f9e4c24e9bf3f878a11505a8d06bec965f0fca02.zip", "SizeBytes": 17460586, "Sha256": "142BAFD7289B0DE74A92758FDDC40B0FD6E8C122EFF08EAF0F51234A04B2550C" },
+    { "Component": "GNU MP (gmp)", "License": "LGPLv3+ / GPLv2+", "PinnedRevision": "f9095918ead819c0a2340232891b5acac24b8085", "Status": "PRESENT", "ArchiveFile": "corresponding_source/gmplib-f9095918ead819c0a2340232891b5acac24b8085.zip", "SizeBytes": 4580986, "Sha256": "E1561E21A199463EC7DFEB4C64AF47F5660720BF9BF192CCFF070D8E8C20ED3F" },
+    { "Component": "GNU FriBidi", "License": "LGPLv2.1+", "PinnedRevision": "15393e4937aa95bcf865d92143735746aeb654fa", "Status": "PRESENT", "ArchiveFile": "corresponding_source/fribidi-15393e4937aa95bcf865d92143735746aeb654fa.zip", "SizeBytes": 2248634, "Sha256": "2B1510089D87FFB135EB15E9C94050B5ECA35A7A153079E7F06E999AFCBF9620" },
+    { "Component": "aribb24", "License": "LGPLv3+", "PinnedRevision": "5e9be272f96e00f15a2f3c5f8ba7e124862aec38", "Status": "PRESENT", "ArchiveFile": "corresponding_source/aribb24-5e9be272f96e00f15a2f3c5f8ba7e124862aec38.zip", "SizeBytes": 59102, "Sha256": "4C78DB4044D9DC6344846C22D2AA70849EBFA46966906ECF9F43BFFC6ABC15E0" },
+    { "Component": "libbluray", "License": "LGPLv2.1+", "PinnedRevision": "4613535451af402c6d72665e8cd88be1b29c9158", "Status": "PRESENT", "ArchiveFile": "corresponding_source/libbluray-4613535451af402c6d72665e8cd88be1b29c9158.zip", "SizeBytes": 1440574, "Sha256": "F95AF53323C833FB6425F3F19AE6C851F2D64E3099CBE86F003515059169716E" },
+    { "Component": "libudfread", "License": "LGPLv2.1+", "PinnedRevision": "b0bc6957e7e07d5f35391f210596d9eb71cffdd9", "Status": "PRESENT", "ArchiveFile": "corresponding_source/libudfread-b0bc6957e7e07d5f35391f210596d9eb71cffdd9.zip", "SizeBytes": 145962, "Sha256": "1EC48AAEAF211F52F4C013022FF5F16F96A399E7FFDA4332AF81F81B7D2FDAE3" },
+    { "Component": "Game_Music_Emu (libgme)", "License": "LGPLv2.1+", "PinnedRevision": "8238afd9503a59ffcec0e2685584d5ce819ad7c6", "Status": "PRESENT", "ArchiveFile": "corresponding_source/game-music-emu-8238afd9503a59ffcec0e2685584d5ce819ad7c6.zip", "SizeBytes": 453463, "Sha256": "35031177FF9F19A9FA12E3F641DBC72D219D5EE2B4D4F3610E9F69721EAC4FEA" },
+    { "Component": "libplacebo", "License": "LGPLv2.1+", "PinnedRevision": "e608e5b799b6515af2689fddbbed66ffae7b724c", "Status": "PRESENT", "ArchiveFile": "corresponding_source/libplacebo-e608e5b799b6515af2689fddbbed66ffae7b724c.zip", "SizeBytes": 1197641, "Sha256": "F8AF294BA3234CD929965413D1ECBC392BA86C4FCECD1B79E4F5C08D9BB0DE52" },
+    { "Component": "librsvg", "License": "LGPLv2.1+", "PinnedRevision": "a6ab2529560de5e17551a9ca3ed9e8a9b9bc9a2e", "Status": "PRESENT", "ArchiveFile": "corresponding_source/librsvg-a6ab2529560de5e17551a9ca3ed9e8a9b9bc9a2e.zip", "SizeBytes": 9319004, "Sha256": "1283B2CB93B00DC7C070DCD1F6383EF81A51022BD1288393437183A515060056" },
+    { "Component": "twolame", "License": "LGPLv2.1+", "PinnedRevision": "6fced852d4d5cfad58cf9dbe3ea619b08e87d398", "Status": "PRESENT", "ArchiveFile": "corresponding_source/twolame-6fced852d4d5cfad58cf9dbe3ea619b08e87d398.zip", "SizeBytes": 485924, "Sha256": "D8A8E1576711E79F2527230B81844C4B9CC990D4B4B788C6DBFCA2C4F557D0AC" },
+    { "Component": "openal-soft", "License": "LGPLv2+", "PinnedRevision": "0609c8df5848040a13d67d790ac65ed95fad265f", "Status": "PRESENT", "ArchiveFile": "corresponding_source/openal-soft-0609c8df5848040a13d67d790ac65ed95fad265f.zip", "SizeBytes": 1914589, "Sha256": "1907334F882F08CFFE88EC5A20C5F25A5F79E954D366C2E2F44FF5BC0A48E8D1" },
+    { "Component": "vapoursynth", "License": "LGPLv2.1+", "PinnedRevision": "R82", "Status": "PRESENT", "ArchiveFile": "corresponding_source/vapoursynth-R82.zip", "SizeBytes": 1346316, "Sha256": "1386EC58D759651A873A811BF615C3EFC98760D9B747FD2CCEF0C4B0275FCF60" },
+    { "Component": "Haivision srt", "License": "MPL-2.0", "PinnedRevision": "23af65f7dafb0f65b80312b859f80aeece557924", "Status": "PRESENT", "ArchiveFile": "corresponding_source/srt-23af65f7dafb0f65b80312b859f80aeece557924.zip", "SizeBytes": 2053327, "Sha256": "9B22CCDD5415FC6AE4885C7CB379ED7267E874A1F0084B80BF572024B8F33FCA" },
+    { "Component": "ZeroMQ (libzmq)", "License": "MPL-2.0", "PinnedRevision": "46493370217ac135246617fa2f6ac819d8b61bfc", "Status": "PRESENT", "ArchiveFile": "corresponding_source/libzmq-46493370217ac135246617fa2f6ac819d8b61bfc.zip", "SizeBytes": 1379807, "Sha256": "6028371F1C3033DCB5D46F8B06915CB3E05B1196E90CADCCC45D5EB5055242C6" }
+  ]
+}
